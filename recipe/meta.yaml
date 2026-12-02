@@ -1,5 +1,5 @@
 {% set name = "pysd" %}
-{% set version = "3.14.3" %}
+{% set version = "3.15.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pysd-{{ version }}.tar.gz
-  sha256: bc073a1d3bda1557455cfca9e0440ed41ae620cebc62b264a15ed1864df05c87
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pysd-{{ version }}.tar.gz
+  sha256: 74bd5124915b2aa88c92c875461bd38f7851cbf4b50a236f7592a09ecc18bf11
 
 build:
   number: 0
